@@ -1,0 +1,134 @@
+body {
+  background-color: #1e1e2f;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 40px;
+}
+
+h2,
+h3 {
+  color: #00bcd4;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px auto;
+  background-color: #2b2b3d;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+th {
+  background-color: #1a1a2e;
+  color: #00bcd4;
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #444;
+}
+
+td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #444;
+}
+
+tr:nth-child(even) {
+  background-color: #26263a;
+}
+
+tr:hover {
+  background-color: #33334d;
+}
+
+button {
+  background-color: #00bcd4;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0097a7;
+}
+
+a.btn-back {
+  display: inline-block;
+  margin: 20px 10px;
+  padding: 12px 25px;
+  background-color: #00bcd4;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+a.btn-back:hover {
+  background-color: #0097a7;
+}
+
+@media (max-width: 768px) {
+  table,
+  thead,
+  tbody,
+  th,
+  td,
+  tr {
+    display: block;
+  }
+
+  th {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  td {
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+  }
+
+  td:before {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    color: #00bcd4;
+    font-weight: bold;
+  }
+
+  td:nth-of-type(1):before {
+    content: 'Make';
+  }
+  td:nth-of-type(2):before {
+    content: 'Model';
+  }
+  td:nth-of-type(3):before {
+    content: 'Customer';
+  }
+  td:nth-of-type(4):before {
+    content: 'Intake Date';
+  }
+  td:nth-of-type(5):before {
+    content: 'Delivery Date';
+  }
+  td:nth-of-type(6):before {
+    content: 'Service Buddy';
+  }
+  td:nth-of-type(7):before {
+    content: 'Service Description';
+  }
+  td:nth-of-type(8):before {
+    content: 'Status';
+  }
+}
